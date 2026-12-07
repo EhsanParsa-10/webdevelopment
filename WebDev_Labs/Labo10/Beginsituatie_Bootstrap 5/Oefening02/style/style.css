@@ -1,0 +1,9 @@
+.box {
+    background-color: #dcdfe6;
+    min-height: 150px;
+    margin-bottom: 15px;
+}
+
+.row > :nth-child(even) .box {
+    background-color: #aab0b8;
+}

@@ -1,0 +1,17 @@
+/* Eigen stijl, bovenop Bootstrap */
+
+html {
+    scroll-behavior: smooth;   /* zacht scrollen naar de secties */
+}
+
+.hoofding {
+    background-color: #1f3a5f; /* donkerblauw */
+}
+
+.card {
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px); /* kaart schuift iets omhoog bij hover */
+}

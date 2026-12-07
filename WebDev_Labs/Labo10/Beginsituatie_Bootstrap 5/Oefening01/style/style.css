@@ -1,0 +1,11 @@
+[class*="col-"] {
+    background-color: #dcdfe6;
+    border: 6px solid white;
+    min-height: 180px;
+}
+
+.col-4:nth-child(2),
+.col-8,
+.col-7 {
+    background-color: #aab0b8;
+}

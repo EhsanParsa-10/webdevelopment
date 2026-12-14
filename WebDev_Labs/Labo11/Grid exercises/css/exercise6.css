@@ -1,0 +1,44 @@
+main{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "blok2"
+        "blok1"
+        "blok3"
+        "blok4";
+    gap: 10px;
+}
+
+.block{
+    padding: 20px;
+    color: white;
+    font-size: 2em;
+    font-weight: bold;
+    text-align: center;
+}
+
+.block1{ grid-area: blok1; background-color: #b63668; }
+.block2{ grid-area: blok2; background-color: #726da8; }
+.block3{ grid-area: blok3; background-color: #7d8cc4; }
+.block4{ grid-area: blok4; background-color: #a0d2db; }
+
+@media screen and (min-width: 773px){
+    main{
+        grid-template-areas:
+            "blok1"
+            "blok3"
+            "blok2"
+            "blok4";
+    }
+}
+
+@media screen and (min-width: 993px){
+    main{
+        grid-template-columns: 1fr 2fr;
+        grid-template-areas:
+            "blok1 blok1"
+            "blok2 blok2"
+            "blok3 blok4";
+    }
+}
+
